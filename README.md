@@ -5,3 +5,5 @@ Please use the panel instead of editing these files by hand.
 
 - `values.json`: `{ "item id": value }`. An item that is not listed is worth its RAP
 - `tags.json`: `{ "item id": ["rare", "projected"] }`
+- `team.json`: Roskid user ids that have the Value Team badge
+- `passwords.json`: `{ "name": locked key }`. Each entry is the panel's key, encrypted with that person's random password
